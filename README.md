@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:00b4d8&height=220&section=header&text=Karim%20Makarimov&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Robotics%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20Automation&descSize=18&descAlignY=58" width="100%" alt="Karim Makarimov"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Aspiring+Robotics+Engineer;Electrical+%26+Electronic+Engineering+%40+UTP;Building+real-world+hardware+%2B+software+solutions" alt="Typing intro"/>
 
 </div>
