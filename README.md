@@ -27,21 +27,6 @@ I build practical engineering solutions that combine **electronics**, **intellig
 
 ---
 
-## `> signal_flow`
-
-```mermaid
-flowchart LR
-    A([💡 Problem]) --> B[📐 CAD Design]
-    B --> C[⚡ Electronics]
-    C --> D[💻 Firmware & Software]
-    D --> E[🖨️ Prototype]
-    E --> F{🧪 Test}
-    F -- fail --> B
-    F -- pass --> G([🚀 Deliver])
-```
-
----
-
 ## `> tech_stack`
 
 **Embedded & Electronics**
@@ -71,7 +56,7 @@ flowchart LR
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| 🚗 **Car Anti-Theft System** *(in development)* | Vehicle immobilizer with owner confirmation by phone, GPS location by SMS and a backup code panel | STM32 · SIM808 · KiCad |
+| 🚗 **Car Anti-Theft System** | Vehicle immobilizer with owner confirmation by phone, GPS location by SMS and a backup code panel | STM32 · SIM808 · KiCad |
 | ♿ **Accessible Wheelchair** *(in development)* | Contributing to the development and planning of an assistive technology project at OCC | Engineering design |
 | 🛢️ **Digital Oilfield Simulations** | Browser-based learning simulations on sensors, monitoring, automation and AI for SPE UTP | Interactive web |
 | 🔥 **Furnace Temperature Control** | Tuned an XMTA-808 PID controller for stable temperature during metal processing | PID · Industrial |
