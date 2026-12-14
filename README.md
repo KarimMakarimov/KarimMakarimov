@@ -4,10 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Aspiring+Robotics+Engineer;Electrical+%26+Electronic+Engineering+%40+UTP;Building+real-world+hardware+%2B+software+solutions" alt="Typing intro"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karim_Makarimov-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/karimmakarimov-ab1574313)
-[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karimmakarimov2@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-KarimMakarimov-181717?style=for-the-badge&logo=github)](https://github.com/KarimMakarimov)
-
 </div>
 
 ---
